@@ -449,6 +449,16 @@ proxy-groups:
     <<: *template-fallback-all
     filter: *FilterKR
     exclude-filter: *FilterHigh
+
+  - name: 🇬🇧英国智能
+    <<: *template-smart-all
+    filter: *FilterUK
+    exclude-filter: *FilterHigh
+
+  - name: 🇬🇧⚠️英国故转
+    <<: *template-fallback-all
+    filter: *FilterUK
+    exclude-filter: *FilterHigh
     
   ##__proxy-groups__占位
 
