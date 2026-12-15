@@ -243,7 +243,7 @@ template-proxies-proxyfirst: &template-proxies-proxyfirst [🪜默认代理, �
 
 template-proxies-directfirst: &template-proxies-directfirst [DIRECT, 🪜默认代理, 🖐️手动切换, 🤖AI故转, 🇭🇰香港智能, 🇨🇳台湾智能, 🇺🇲美国智能]
 
-template-proxies-aifirst: &template-proxies-aifirst [🤖AI故转, 🪜默认代理, 🖐️手动切换, 🇭🇰香港智能, 🇨🇳台湾智能, 🇺🇲美国智能, DIRECT]
+template-proxies-aifirst: &template-proxies-aifirst [🤖国外AI, 🤖AI故转, 🪜默认代理, 🖐️手动切换, 🇭🇰香港智能, 🇨🇳台湾智能, 🇺🇲美国智能, DIRECT]
 
 # 模板-Smart策略组-引入全部节点-后续只需附加筛选规则
 template-smart-all: &template-smart-all
@@ -317,12 +317,6 @@ proxy-groups:
   - name: 🤖国外AI
     type: select
     proxies:
-      - 🖐️手动切换
-      - 🇭🇰香港智能
-      - 🇨🇳台湾智能
-      - 🇺🇲美国智能
-      - 🌏亚太智能
-      - 🤖AI故转
       ##__ai__占位
       - DIRECT
 
