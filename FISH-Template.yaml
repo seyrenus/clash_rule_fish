@@ -317,15 +317,12 @@ proxy-groups:
   - name: 🤖国外AI
     type: select
     proxies:
-      - 🇨🇳台湾智能
       - 🖐️手动切换
       - 🇭🇰香港智能
       - 🇨🇳台湾智能
-      - 🇸🇬狮城智能
-      - 🇯🇵日本智能
       - 🇺🇲美国智能
-      - 🇬🇧英国智能
-      - 🇰🇷韩国智能
+      - 🌏亚太智能
+      - 🤖AI故转
       ##__ai__占位
       - DIRECT
 
@@ -411,16 +408,6 @@ proxy-groups:
     <<: *template-smart-all
     filter: *MatchRule_US
     exclude-filter: *MatchRule_High
-
-  - name: 🇬🇧英国智能
-    <<: *template-smart-all
-    filter: *FilterUK
-    exclude-filter: *FilterHigh
-
-  - name: 🇬🇧⚠️英国故转
-    <<: *template-fallback-all
-    filter: *FilterUK
-    exclude-filter: *FilterHigh
     
   ##__proxy-groups__占位
 
